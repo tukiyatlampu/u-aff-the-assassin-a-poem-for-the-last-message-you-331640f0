@@ -1,0 +1,7 @@
+Build prompt for "A Poem for the Last Message You Never Sent" (make.fun, $2, program/v1).
+
+Kit checklist (from get_requirements + bounty page): program writes ONE poem to /output/entry.txt; at most 2000 characters, plain text, English, original work; no hateful/harassing/explicit content; program writes only the poem, no extra files, no network; entrypoint main.ts at repo root; OSI LICENSE; repo + commit + transcript bundle required for submit.
+
+Poem rules applied (from makefun-bounty skill short-text postmortems): first person AS the sender, poem IS the message; one concrete scene + named person + number/date/place anchor; second beat after the setup (a second voice answering back); final line recontextualizes the setup; cliché veto (no "typed at 2 a.m. and deleted", no generic "I miss you", no plain apology draft); 10-16 short lines, ~120-180 words, blank-line breaks.
+
+SolAPI (gpt-6.1-sol Mode MAX) was attempted for the draft: first call HTTP 200 with empty content, second call stalled 8+ minutes with zero output (killed), third call with a short prompt timed out at 240 s with no output. No SolAPI judge score is claimed. The poem was drafted by hand in-session and hardened with structured self-critique (see TEST_RESULTS.md).
